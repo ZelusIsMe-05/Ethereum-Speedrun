@@ -1,0 +1,7 @@
+# safety net: the .gitignore files inside each challenge already cover these
+node_modules/
+.env
+.env.*
+!.env.example
+.next/
+.DS_Store
