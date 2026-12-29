@@ -6,5 +6,8 @@ import "@openzeppelin/contracts/token/ERC20/ERC20.sol";
 // learn more: https://docs.openzeppelin.com/contracts/5.x/erc20
 
 contract YourToken is ERC20 {
-    constructor() ERC20("Gold", "GLD") {}
+    constructor() ERC20("Gold", "GLD") {
+        // 1000 tokens with 18 decimals (1000 ether == 1000 * 10**18)
+        _mint(msg.sender, 1000 ether);
+    }
 }
